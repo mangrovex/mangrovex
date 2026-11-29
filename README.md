@@ -69,14 +69,14 @@ ahora:      Sabea (l10n Ecuador sobre Odoo 20) · Musubi · Chaskidoo · Teller
 <!-- Esta sección la actualiza la Action "Actualizar README". No la edites a mano. -->
 | Repositorio | Descripción | Lenguaje | Último push |
 |---|---|---|---|
+| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hoy |
+| [**nexblo-odoo**](https://github.com/mangrovex/nexblo-odoo) | — | `Python` | hoy |
+| [**nexblo-tutorial**](https://github.com/mangrovex/nexblo-tutorial) | Tutorial de Hyperledger Fabric 2.5.16 en español, por Nexblo. | `JavaScript` | hoy |
 | [**nexblo**](https://github.com/mangrovex/nexblo) | — | `HTML` | hoy |
 | [**musubi**](https://github.com/mangrovex/musubi) | Zato development Framework | `Python` | hoy |
-| [**crm-lead-routing**](https://github.com/mangrovex/crm-lead-routing) | — | `Python` | hace 2 días |
-| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hace 2 días |
-| [**account_facturaec_invoice**](https://github.com/mangrovex/account_facturaec_invoice) | Odoo addon for FacturaEC invoice integration. | `—` | hace 2 días |
-| [**flutter_paymentez_sdk**](https://github.com/mangrovex/flutter_paymentez_sdk) | SDK de Paymentez para flutter | `Dart` | hace 10 meses |
+| [**crm-lead-routing**](https://github.com/mangrovex/crm-lead-routing) | — | `Python` | hace 3 días |
 
-<sub>Actualizado automáticamente el 2026-11-28 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
+<sub>Actualizado automáticamente el 2026-11-29 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
 <!-- REPOS:END -->
 
 ### 🛠️ Stack
