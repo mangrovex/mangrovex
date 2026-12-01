@@ -71,12 +71,12 @@ ahora:      Sabea (l10n Ecuador sobre Odoo 20) · Musubi · Chaskidoo · Teller
 |---|---|---|---|
 | [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | ayer |
 | [**nexblo-odoo**](https://github.com/mangrovex/nexblo-odoo) | — | `Python` | ayer |
-| [**nexblo-tutorial**](https://github.com/mangrovex/nexblo-tutorial) | Tutorial de Hyperledger Fabric 2.5.16 en español, por Nexblo. | `JavaScript` | ayer |
-| [**nexblo**](https://github.com/mangrovex/nexblo) | — | `HTML` | ayer |
-| [**musubi**](https://github.com/mangrovex/musubi) | Zato development Framework | `Python` | ayer |
+| [**nexblo-tutorial**](https://github.com/mangrovex/nexblo-tutorial) | Tutorial de Hyperledger Fabric 2.5.16 en español, por Nexblo. | `JavaScript` | hace 2 días |
+| [**nexblo**](https://github.com/mangrovex/nexblo) | — | `HTML` | hace 2 días |
+| [**musubi**](https://github.com/mangrovex/musubi) | Zato development Framework | `Python` | hace 2 días |
 | [**crm-lead-routing**](https://github.com/mangrovex/crm-lead-routing) | — | `Python` | hace 4 días |
 
-<sub>Actualizado automáticamente el 2026-11-30 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
+<sub>Actualizado automáticamente el 2026-12-01 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
 <!-- REPOS:END -->
 
 ### 🛠️ Stack
