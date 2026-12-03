@@ -69,14 +69,14 @@ ahora:      Sabea (l10n Ecuador sobre Odoo 20) · Musubi · Chaskidoo · Teller
 <!-- Esta sección la actualiza la Action "Actualizar README". No la edites a mano. -->
 | Repositorio | Descripción | Lenguaje | Último push |
 |---|---|---|---|
-| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hace 2 días |
-| [**nexblo-odoo**](https://github.com/mangrovex/nexblo-odoo) | — | `Python` | hace 2 días |
-| [**nexblo-tutorial**](https://github.com/mangrovex/nexblo-tutorial) | Tutorial de Hyperledger Fabric 2.5.16 en español, por Nexblo. | `JavaScript` | hace 3 días |
-| [**nexblo**](https://github.com/mangrovex/nexblo) | — | `HTML` | hace 3 días |
-| [**musubi**](https://github.com/mangrovex/musubi) | Zato development Framework | `Python` | hace 3 días |
-| [**crm-lead-routing**](https://github.com/mangrovex/crm-lead-routing) | — | `Python` | hace 5 días |
+| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hace 4 días |
+| [**nexblo-odoo**](https://github.com/mangrovex/nexblo-odoo) | — | `Python` | hace 4 días |
+| [**nexblo-tutorial**](https://github.com/mangrovex/nexblo-tutorial) | Tutorial de Hyperledger Fabric 2.5.16 en español, por Nexblo. | `JavaScript` | hace 4 días |
+| [**nexblo**](https://github.com/mangrovex/nexblo) | — | `HTML` | hace 4 días |
+| [**musubi**](https://github.com/mangrovex/musubi) | Zato development Framework | `Python` | hace 4 días |
+| [**crm-lead-routing**](https://github.com/mangrovex/crm-lead-routing) | — | `Python` | hace 7 días |
 
-<sub>Actualizado automáticamente el 2026-12-02 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
+<sub>Actualizado automáticamente el 2026-12-03 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
 <!-- REPOS:END -->
 
 ### 🛠️ Stack
