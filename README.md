@@ -73,7 +73,7 @@ ahora:      Sabea (l10n Ecuador sobre Odoo 20) · Musubi · Chaskidoo · Teller
 | [**nexblo-odoo**](https://github.com/mangrovex/nexblo-odoo) | — | `Python` | hace 5 días |
 | [**nexblo-tutorial**](https://github.com/mangrovex/nexblo-tutorial) | Tutorial de Hyperledger Fabric 2.5.16 en español, por Nexblo. | `JavaScript` | hace 5 días |
 | [**nexblo**](https://github.com/mangrovex/nexblo) | — | `HTML` | hace 5 días |
-| [**musubi**](https://github.com/mangrovex/musubi) | Zato development Framework | `Python` | hace 5 días |
+| [**musubi**](https://github.com/mangrovex/musubi) | Zato development Framework | `Python` | hace 6 días |
 | [**crm-lead-routing**](https://github.com/mangrovex/crm-lead-routing) | — | `Python` | hace 8 días |
 
 <sub>Actualizado automáticamente el 2026-12-04 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
