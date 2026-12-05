@@ -69,14 +69,14 @@ ahora:      Sabea (l10n Ecuador sobre Odoo 20) · Musubi · Chaskidoo · Teller
 <!-- Esta sección la actualiza la Action "Actualizar README". No la edites a mano. -->
 | Repositorio | Descripción | Lenguaje | Último push |
 |---|---|---|---|
-| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hace 5 días |
-| [**nexblo-odoo**](https://github.com/mangrovex/nexblo-odoo) | — | `Python` | hace 5 días |
-| [**nexblo-tutorial**](https://github.com/mangrovex/nexblo-tutorial) | Tutorial de Hyperledger Fabric 2.5.16 en español, por Nexblo. | `JavaScript` | hace 5 días |
-| [**nexblo**](https://github.com/mangrovex/nexblo) | — | `HTML` | hace 5 días |
-| [**musubi**](https://github.com/mangrovex/musubi) | Zato development Framework | `Python` | hace 6 días |
-| [**crm-lead-routing**](https://github.com/mangrovex/crm-lead-routing) | — | `Python` | hace 8 días |
+| [**custodia**](https://github.com/mangrovex/custodia) | — | `Python` | hoy |
+| [**Dosojin**](https://github.com/mangrovex/Dosojin) | Transporte terrestre | `Python` | hoy |
+| [**Sumiyoshi**](https://github.com/mangrovex/Sumiyoshi) | Es el nombre de tres deidades del mar que protegen a marineros, pescadores y viajes por agua | `—` | hoy |
+| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hace 6 días |
+| [**nexblo-odoo**](https://github.com/mangrovex/nexblo-odoo) | — | `Python` | hace 6 días |
+| [**nexblo-tutorial**](https://github.com/mangrovex/nexblo-tutorial) | Tutorial de Hyperledger Fabric 2.5.16 en español, por Nexblo. | `JavaScript` | hace 6 días |
 
-<sub>Actualizado automáticamente el 2026-12-04 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
+<sub>Actualizado automáticamente el 2026-12-05 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
 <!-- REPOS:END -->
 
 ### 🛠️ Stack
