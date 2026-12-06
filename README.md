@@ -69,12 +69,12 @@ ahora:      Sabea (l10n Ecuador sobre Odoo 20) · Musubi · Chaskidoo · Teller
 <!-- Esta sección la actualiza la Action "Actualizar README". No la edites a mano. -->
 | Repositorio | Descripción | Lenguaje | Último push |
 |---|---|---|---|
+| [**mangrovex-typeface**](https://github.com/mangrovex/mangrovex-typeface) | — | `Python` | hoy |
 | [**custodia**](https://github.com/mangrovex/custodia) | — | `Python` | hoy |
-| [**Dosojin**](https://github.com/mangrovex/Dosojin) | Transporte terrestre | `Python` | hoy |
+| [**Dosojin**](https://github.com/mangrovex/Dosojin) | Transporte terrestre | `Python` | ayer |
 | [**Sumiyoshi**](https://github.com/mangrovex/Sumiyoshi) | Es el nombre de tres deidades del mar que protegen a marineros, pescadores y viajes por agua | `—` | ayer |
 | [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hace 7 días |
 | [**nexblo-odoo**](https://github.com/mangrovex/nexblo-odoo) | — | `Python` | hace 7 días |
-| [**nexblo-tutorial**](https://github.com/mangrovex/nexblo-tutorial) | Tutorial de Hyperledger Fabric 2.5.16 en español, por Nexblo. | `JavaScript` | hace 7 días |
 
 <sub>Actualizado automáticamente el 2026-12-06 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
 <!-- REPOS:END -->
