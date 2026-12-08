@@ -72,9 +72,9 @@ ahora:      Sabea (l10n Ecuador sobre Odoo 20) · Musubi · Chaskidoo · Teller
 | [**hr_employee_dashboard**](https://github.com/mangrovex/hr_employee_dashboard) | — | `SCSS` | ayer |
 | [**Dosojin**](https://github.com/mangrovex/Dosojin) | Transporte terrestre | `Python` | ayer |
 | [**mangrovex-typeface**](https://github.com/mangrovex/mangrovex-typeface) | — | `Python` | ayer |
-| [**custodia**](https://github.com/mangrovex/custodia) | — | `Python` | ayer |
+| [**custodia**](https://github.com/mangrovex/custodia) | — | `Python` | hace 2 días |
 | [**Sumiyoshi**](https://github.com/mangrovex/Sumiyoshi) | Es el nombre de tres deidades del mar que protegen a marineros, pescadores y viajes por agua | `—` | hace 3 días |
-| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hace 8 días |
+| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hace 9 días |
 
 <sub>Actualizado automáticamente el 2026-12-08 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
 <!-- REPOS:END -->
