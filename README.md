@@ -69,14 +69,14 @@ ahora:      Sabea (l10n Ecuador sobre Odoo 20) · Musubi · Chaskidoo · Teller
 <!-- Esta sección la actualiza la Action "Actualizar README". No la edites a mano. -->
 | Repositorio | Descripción | Lenguaje | Último push |
 |---|---|---|---|
-| [**hr_employee_dashboard**](https://github.com/mangrovex/hr_employee_dashboard) | — | `SCSS` | ayer |
-| [**Dosojin**](https://github.com/mangrovex/Dosojin) | Transporte terrestre | `Python` | ayer |
-| [**mangrovex-typeface**](https://github.com/mangrovex/mangrovex-typeface) | — | `Python` | ayer |
+| [**hr_employee_dashboard**](https://github.com/mangrovex/hr_employee_dashboard) | — | `SCSS` | hace 2 días |
+| [**Dosojin**](https://github.com/mangrovex/Dosojin) | Transporte terrestre | `Python` | hace 2 días |
+| [**mangrovex-typeface**](https://github.com/mangrovex/mangrovex-typeface) | — | `Python` | hace 2 días |
 | [**custodia**](https://github.com/mangrovex/custodia) | — | `Python` | hace 2 días |
-| [**Sumiyoshi**](https://github.com/mangrovex/Sumiyoshi) | Es el nombre de tres deidades del mar que protegen a marineros, pescadores y viajes por agua | `—` | hace 3 días |
-| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hace 9 días |
+| [**Sumiyoshi**](https://github.com/mangrovex/Sumiyoshi) | Es el nombre de tres deidades del mar que protegen a marineros, pescadores y viajes por agua | `—` | hace 4 días |
+| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hace 10 días |
 
-<sub>Actualizado automáticamente el 2026-12-08 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
+<sub>Actualizado automáticamente el 2026-12-09 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
 <!-- REPOS:END -->
 
 ### 🛠️ Stack
