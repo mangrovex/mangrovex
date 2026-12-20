@@ -69,7 +69,7 @@ ahora:      Sabea (l10n Ecuador sobre Odoo 20) · Musubi · Chaskidoo · Teller
 <!-- Esta sección la actualiza la Action "Actualizar README". No la edites a mano. -->
 | Repositorio | Descripción | Lenguaje | Último push |
 |---|---|---|---|
-| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hoy |
+| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | ayer |
 | [**hr_employee_dashboard**](https://github.com/mangrovex/hr_employee_dashboard) | — | `SCSS` | hace 13 días |
 | [**Dosojin**](https://github.com/mangrovex/Dosojin) | Transporte terrestre | `Python` | hace 13 días |
 | [**mangrovex-typeface**](https://github.com/mangrovex/mangrovex-typeface) | — | `Python` | hace 13 días |
