@@ -71,7 +71,7 @@ ahora:      Sabea (l10n Ecuador sobre Odoo 20) · Musubi · Chaskidoo · Teller
 |---|---|---|---|
 | [**que-funcione-de-verdad**](https://github.com/mangrovex/que-funcione-de-verdad) | — | `HTML` | hoy |
 | [**bingoware-plus**](https://github.com/mangrovex/bingoware-plus) | Bingo de 75 bolas: tablas, bolillero virtual y verificación de ganadoras. Tauri 2 y Rust. | `Rust` | hoy |
-| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hace 3 días |
+| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hace 4 días |
 | [**hr_employee_dashboard**](https://github.com/mangrovex/hr_employee_dashboard) | — | `SCSS` | hace 16 días |
 | [**Dosojin**](https://github.com/mangrovex/Dosojin) | Transporte terrestre | `Python` | hace 16 días |
 | [**mangrovex-typeface**](https://github.com/mangrovex/mangrovex-typeface) | — | `Python` | hace 16 días |
