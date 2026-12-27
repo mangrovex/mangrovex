@@ -69,14 +69,14 @@ ahora:      Sabea (l10n Ecuador sobre Odoo 20) · Musubi · Chaskidoo · Teller
 <!-- Esta sección la actualiza la Action "Actualizar README". No la edites a mano. -->
 | Repositorio | Descripción | Lenguaje | Último push |
 |---|---|---|---|
-| [**nurikkun**](https://github.com/mangrovex/nurikkun) | — | `Python` | hoy |
+| [**nurikkun**](https://github.com/mangrovex/nurikkun) | — | `Python` | ayer |
 | [**bingoware-plus**](https://github.com/mangrovex/bingoware-plus) | Bingo de 75 bolas: tablas, bolillero virtual y verificación de ganadoras. Tauri 2 y Rust. | `Rust` | ayer |
 | [**nexblo**](https://github.com/mangrovex/nexblo) | — | `HTML` | ayer |
 | [**mangrovex-typeface**](https://github.com/mangrovex/mangrovex-typeface) | — | `Python` | ayer |
 | [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | ayer |
 | [**manex-bot**](https://github.com/mangrovex/manex-bot) | — | `JavaScript` | ayer |
 
-<sub>Actualizado automáticamente el 2026-12-26 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
+<sub>Actualizado automáticamente el 2026-12-27 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
 <!-- REPOS:END -->
 
 ### 🛠️ Stack
