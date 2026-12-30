@@ -69,12 +69,12 @@ ahora:      Sabea (l10n Ecuador sobre Odoo 20) · Musubi · Chaskidoo · Teller
 <!-- Esta sección la actualiza la Action "Actualizar README". No la edites a mano. -->
 | Repositorio | Descripción | Lenguaje | Último push |
 |---|---|---|---|
+| [**course_odoo_ia**](https://github.com/mangrovex/course_odoo_ia) | Curso de desarrollo de módulos Odoo 20 Community con OpenSpec e IA | `Python` | hoy |
+| [**greenbook-freight-forwarding**](https://github.com/mangrovex/greenbook-freight-forwarding) | Comercio exterior y Freight Forwarding · Mangrovex Greenbooks · Ecuador | `Python` | hoy |
 | [**nurikkun**](https://github.com/mangrovex/nurikkun) | — | `Python` | hace 4 días |
-| [**bingoware-plus**](https://github.com/mangrovex/bingoware-plus) | Bingo de 75 bolas: tablas, bolillero virtual y verificación de ganadoras. Tauri 2 y Rust. | `Rust` | hace 4 días |
-| [**nexblo**](https://github.com/mangrovex/nexblo) | — | `HTML` | hace 4 días |
-| [**mangrovex-typeface**](https://github.com/mangrovex/mangrovex-typeface) | — | `Python` | hace 4 días |
-| [**chaskidoo**](https://github.com/mangrovex/chaskidoo) | Odoo Development framework | `Python` | hace 4 días |
-| [**manex-bot**](https://github.com/mangrovex/manex-bot) | — | `JavaScript` | hace 4 días |
+| [**bingoware-plus**](https://github.com/mangrovex/bingoware-plus) | Bingo de 75 bolas: tablas, bolillero virtual y verificación de ganadoras. Tauri 2 y Rust. | `Rust` | hace 5 días |
+| [**nexblo**](https://github.com/mangrovex/nexblo) | — | `HTML` | hace 5 días |
+| [**mangrovex-typeface**](https://github.com/mangrovex/mangrovex-typeface) | — | `Python` | hace 5 días |
 
 <sub>Actualizado automáticamente el 2026-12-30 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
 <!-- REPOS:END -->
