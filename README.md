@@ -69,12 +69,12 @@ ahora:      Sabea (l10n Ecuador sobre Odoo 20) · Musubi · Chaskidoo · Teller
 <!-- Esta sección la actualiza la Action "Actualizar README". No la edites a mano. -->
 | Repositorio | Descripción | Lenguaje | Último push |
 |---|---|---|---|
+| [**procesos_que_piensan**](https://github.com/mangrovex/procesos_que_piensan) | Proyecto del libro Procesos que piensan | `HTML` | hoy |
+| [**que-funcione-de-verdad**](https://github.com/mangrovex/que-funcione-de-verdad) | — | `HTML` | hoy |
+| [**course_odoo_ia**](https://github.com/mangrovex/course_odoo_ia) | Edición web de Desarrollo de módulos Odoo 20 Community · greenbooks | `HTML` | hoy |
 | [**ishizue-open-suite**](https://github.com/mangrovex/ishizue-open-suite) | Open business modules for Ishizue Open Platform | `Shell` | hoy |
 | [**ishizue-open-platform**](https://github.com/mangrovex/ishizue-open-platform) | MIT-licensed Ishizue framework, izu CLI and runtime | `Rust` | hoy |
 | [**ishizue**](https://github.com/mangrovex/ishizue) | ishizue project site \| EN and ES Latam | `Rust` | hoy |
-| [**nurikkun**](https://github.com/mangrovex/nurikkun) | — | `Python` | hace 7 días |
-| [**bingoware-plus**](https://github.com/mangrovex/bingoware-plus) | Bingo de 75 bolas: tablas, bolillero virtual y verificación de ganadoras. Tauri 2 y Rust. | `Rust` | hace 7 días |
-| [**nexblo**](https://github.com/mangrovex/nexblo) | — | `HTML` | hace 7 días |
 
 <sub>Actualizado automáticamente el 2027-01-02 · [ver todos los desarrollos](https://mangrovex.github.io)</sub>
 <!-- REPOS:END -->
